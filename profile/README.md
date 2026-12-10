@@ -1,4 +1,9 @@
-<a href="https://croon.dev"><img src="https://img.shields.io/badge/Croon.-000000?style=for-the-badge" alt="Croon." height="40"></a>
+<a href="https://croon.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/croonhq/.github/raw/main/profile/croon-dark.svg">
+    <img src="https://github.com/croonhq/.github/raw/main/profile/croon-light.svg" alt="Croon." height="48">
+  </picture>
+</a>
 
 **The headless CMS you upload to any PHP hosting.** No Node, no Docker, no external services: your client's content stays on their server, and AI agents work through the same API as your editors.
 
