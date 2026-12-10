@@ -5,6 +5,8 @@
   </picture>
 </a>
 
+<br>
+
 **The headless CMS you upload to any PHP hosting.** No Node, no Docker, no external services: your client's content stays on their server, and AI agents work through the same API as your editors.
 
 Developers love Croon for its…
